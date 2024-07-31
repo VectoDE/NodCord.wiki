@@ -1,1 +1,1 @@
-2018-2024 &copy; Vecto. | All rights reserved.
+&copy; 2018-2024 Vecto. | All rights reserved.
