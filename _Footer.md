@@ -1,1 +1,1 @@
-&copy; 2018-2024 Vecto. | All rights reserved.
+NodCord is MIT licensed. [Repository](https://github.com/VectoDE/NodCord) · [Issues](https://github.com/VectoDE/NodCord/issues) · [Discussions](https://github.com/VectoDE/NodCord/discussions) · [Security policy](https://github.com/VectoDE/NodCord/blob/main/SECURITY.md)
